@@ -1,0 +1,15 @@
+# 浏览器 profile —— 含登录态/cookies/历史,绝对不能提交!
+.chrome-profile/
+
+# 依赖
+node_modules/
+
+# macOS
+.DS_Store
+
+# 临时文件
+*.log
+/tmp/
+
+# 个人草稿(非工具内容)
+article-*.md
